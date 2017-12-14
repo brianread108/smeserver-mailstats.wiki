@@ -1,6 +1,6 @@
 Welcome to the smeserver-mailstats wiki!
 
-This is a copy of the current amilstats wiki page on https://wiki.contribs.org/Mailstats
+This is a copy of the current mailstats wiki page on https://wiki.contribs.org/Mailstats
 
 === Version ===
 {{ #smeversion: smeserver-mailstats}}
